@@ -1,0 +1,2 @@
+en la lista la posición empieza por el "cero" y de izquierda a derecha
+si quieres usar indices negativos de derecha a izquierda

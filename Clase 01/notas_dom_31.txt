@@ -1,0 +1,6 @@
+pip install django(sirve para instalar de manera manual las librerias)
+pip freeze(para ver las librerias que estan instaladas en mi entorno virtual)
+python.exe -m pip install --upgrade pip(para actualizar mi pip)
+pip install django==5.01(para instalar una version especifica)
+pip freeze > ./requirements.txt(para que me salgan los nombres de las librerias en orden)
+pip install -r requirements.txt(para que en un nuevo entorno virtual pueda instalar las librerias de mi antiguo entorno virtual de golpe)

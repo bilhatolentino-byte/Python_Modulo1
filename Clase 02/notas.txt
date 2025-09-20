@@ -1,0 +1,3 @@
+si var_2=false, no usar "if"
+la conversión de str a int solo se da cuando todos los datos de str= "445662" son números
+no es posible convertir de str a int
